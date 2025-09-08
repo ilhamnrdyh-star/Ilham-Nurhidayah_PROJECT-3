@@ -1,0 +1,195 @@
+:root {
+  --primary: #4f46e5;
+  --secondary: #9333ea;
+  --accent: #f59e0b;
+  --background: #f9fafb;
+  --dark-bg: #111827;
+  --text: #1f2937;
+  --light: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, var(--background), #e5e7eb);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.app-header {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.app-header .bar {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+}
+
+.app-header .brand {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.4rem;
+  color: var(--primary);
+}
+
+.app-header .brand .logo {
+  width: 35px;
+  height: 35px;
+  background: var(--primary);
+  border-radius: 50%;
+  margin-right: 10px;
+  box-shadow: 0 4px 8px var(--shadow);
+}
+
+.nav a {
+  margin: 0 0.8rem;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.nav a:hover {
+  color: var(--secondary);
+  transform: translateY(-2px);
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.center {
+  text-align: center;
+}
+
+.muted {
+  color: #6b7280;
+}
+
+.card {
+  background: var(--light);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px var(--shadow);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.cols-3 {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.textarea {
+  height: 120px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.4rem;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+.feed {
+  margin-top: 2rem;
+}
+
+.comment {
+  background: var(--light);
+  border-radius: 0.8rem;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.comment .username {
+  font-weight: bold;
+  color: var(--primary);
+}
+
+.comment .actions {
+  margin-top: 0.5rem;
+}
+
+.comment button {
+  background: none;
+  border: none;
+  color: var(--secondary);
+  cursor: pointer;
+  margin-right: 1rem;
+  font-size: 0.9rem;
+}
+
+.comment button:hover {
+  text-decoration: underline;
+}
+
+footer {
+  background: #f3f4f6;
+  padding: 2rem;
+  margin-top: 3rem;
+}
+
+@media (max-width: 768px) {
+  .app-header .bar {
+    flex-direction: column;
+  }
+  .nav {
+    margin-top: 1rem;
+  }
+}
